@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nominations | Game of the Year</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Game of the Year</div>
+            <ul class="nav-links">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="nominations.html">Nominations</a></li> 
+                <li><a href="voting.html">Voting</a></li> 
+                <li><a href="hall_of_fame.html">Hall of Fame</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="spotlight.html">Spotlight</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="featured-image-left"> </div>
+    <div class="featured-image-right"></div> 
+
+    <main>
+        <!-- Main content area -->
+    
+        <!-- Hero Section -->
+        <section class="hero">
+            <!-- Section introducing the nominations form -->
+            <h1>Nominate Your Favorite Game</h1>
+            <!-- Heading inviting users to nominate their favorite game -->
+            <p>
+                Let us know which games deserve the Game of the Year award. Submit your nominations below!
+            </p>
+            <!-- Brief description of the purpose of this page -->
+        </section>
+    
+        <!-- Nomination Form -->
+        <section class="nominations-form">
+            <!-- Section containing the nomination form -->
+            <div class="form-container">
+                <!-- Div to style and structure the form -->
+                <form action="submit_nomination.php" method="POST">
+                    <!-- Form to collect nomination details, data sent via POST to a PHP script -->
+                    <fieldset>
+                        <!-- Groups related input elements together -->
+                        <legend>Nomination Details</legend>
+                        <!-- Title for the grouped form elements -->
+    
+                        <label for="game-name">Game Name:</label>
+                        <!-- Label for the game name input field -->
+                        <input type="text" id="game-name" name="game-name" required>
+                        <!-- Text input for entering the game name (required field) -->
+                        <span id="gmae-name-error" class="error-message"></span>
+                        <!-- Span to display error messages for game name input -->
+    
+                        <label for="release-year">Release Year:</label>
+                        <!-- Label for the release year input field -->
+                        <input type="number" id="release-year" name="release-year" min="2000" max="2024" required>
+                        <!-- Number input for entering the release year, restricted to a valid range (required field) -->
+                        <span id="release-year-error" class="error-message"></span>
+                        <!-- Span to display error messages for release year input -->
+    
+                        <label for="game-category">Category:</label>
+                        <!-- Label for the game category dropdown -->
+                        <select id="game-category" name="game-category" required>
+                            <!-- Dropdown menu for selecting a game category -->
+                            <option value="action">Action</option>
+                            <!-- Option for Action category -->
+                            <option value="adventure">Adventure</option>
+                            <!-- Option for Adventure category -->
+                            <option value="rpg">RPG</option>
+                            <!-- Option for RPG category -->
+                            <option value="shooter">Shooter</option>
+                            <!-- Option for Shooter category -->
+                            <option value="strategy">Strategy</option>
+                            <!-- Option for Strategy category -->
+                        </select>
+    
+                        <label for="reason">Why This Game?</label>
+                        <!-- Label for the reason textarea -->
+                        <textarea id="reason" name="reason" rows="4" required></textarea>
+                        <!-- Textarea for entering a justification for the nomination (required field) -->
+    
+                        <label for="email">Your Email:</label>
+                        <!-- Label for the email input field -->
+                        <input type="email" id="email" name="email" required>
+                        <!-- Email input for entering the user's email (required field) -->
+                        <span id="email_error" class="error-message"></span>
+                        <!-- Span to display error messages for email input -->
+    
+                        <label for="phone-number"> Phone number:</label>
+                        <!-- Label for the phone number input field -->
+                        <input type="phone-number" id="phone-number" name="phone-number" required>
+                        <!-- Input for entering the user's phone number (required field) -->
+                        <span id="phone-number-error" class="error-message"></span>
+                        <!-- Span to display error messages for phone number input -->
+    
+                        <button type="submit" class="spotlight-btn">Submit Nomination</button>
+                        <!-- Submit button to send the form data -->
+                    </fieldset>
+                </form>
+            </div>
+        </section>
+    </main>
+    
+
+    <footer>
+        <p>&copy; 2024 Game of the Year. All rights reserved.</p>
+    </footer>
+    <script src="JavaScript/MainPageHeight.js"></script>
+    <script src="JavaScript/HomePageLeftImage.js"></script>
+    <script src="JavaScript/HomePageRightImage.js"></script>
+    <script src="JavaScript/nominationsValidation.js"></script>
+    
+</body>
+</html>

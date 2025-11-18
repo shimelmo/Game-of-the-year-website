@@ -1,0 +1,503 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #f5f5f5;
+    background-color: #121212;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+   
+}
+
+/* Header and Navigation */
+header {
+    background-color: #1e1e2f;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    border-bottom: 2px solid #ff9800; /* Adds an orange bar at the bottom of the header */
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em 2em;
+}
+
+nav .logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #ff9800;
+    text-transform: uppercase;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2em;
+}
+
+.nav-links li {
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #f5f5f5;
+    font-size: 1.1em;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ff9800;
+}
+
+/* Main Content */
+main {
+    max-width: 60%;
+    margin: 2em auto;
+    padding: 1em 2em;
+    background-color: #1e1e2f;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    position: relative;
+    z-index: 0;
+}
+
+main h1, main h2, main h3 {
+    color: #ff9800;
+    margin-bottom: 1em;
+}
+
+main p {
+    color: #dcdcdc;
+    margin-bottom: 1.5em;
+}
+
+
+
+/* Footer */
+footer {
+    background-color: #1e1e2f;
+    color: #f5f5f5;
+    text-align: center;
+    padding: 1em 0;
+    border-top: 2px solid #ff9800;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    color: #fff;
+    padding: 1em 2em;
+    border-radius: 8px;
+}
+
+/*Changes the first heading one each page to a default font size and spacing under */
+.hero h1 {
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 1.5em;
+}
+
+/* About Section */
+.about {
+    text-align: center;
+    margin: 2em 0;
+}
+
+.about h2 {
+    color: #ff9800;
+    margin-bottom: 1em;
+}
+
+.about p {
+    font-size: 1.1em;
+    color: #dcdcdc;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Highlights Section */
+.highlights {
+    text-align: center; /* Centers text inside the section */
+    margin: 3em auto; /* Centers the section vertically with margin */
+    width: 100%; /* Ensures full-width alignment */
+}
+
+.highlights h2 {
+    font-size: 2em;
+    color: #ff9800;
+    margin-bottom: 1.5em; /* Adds space between the header and the boxes */
+}
+
+/* Container for Floating Boxes */
+.highlight-container {
+    display: flex; /* Flexbox for aligning boxes */
+    justify-content: center; /* Centers the boxes horizontally */
+    gap: 2em; /* Adds spacing between the boxes */
+    flex-wrap: wrap; /* Allows boxes to stack if screen width is small */
+}
+
+/* Individual Floating Boxes */
+.floating-box {
+    flex: 1 1 300px; /* Ensures consistent size for boxes */
+    max-width: 300px; /* Limits the maximum width of each box */
+    background-color: #1e1e2f;
+    color: #fff;
+    padding: 1em;
+    border-radius: 8px;
+    border: 2px solid #ff9800;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Form Container */
+.form-container {
+    max-width: 80%;
+    margin: 2em auto; /* Centered and responsive */
+    padding: 6em;
+    background-color: #24243c; /* Dark slate-like tone for contrast */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); /* Adds depth */
+    border-radius: 8px; /* Smooth edges for a modern look */
+    color: #f5f5f5; /* Matches text color of the site */
+}
+
+/* Form Fields */
+.form-container input,
+.form-container select,
+.form-container textarea {
+    width: 100%; /* Full width for all inputs */
+    padding: 0.75em;
+    margin-bottom: 1.5em;
+    border: 1px solid #f5f5f5; /* Adds a white border outline */
+    border-radius: 5px;
+    background-color: #28293e; /* Slightly lighter than the background */
+    color: #f5f5f5;
+    font-size: 1em;
+    resize: none;
+}
+
+/* Labels */
+.form-container label {
+    font-weight: bold;
+    margin-bottom: 0.5em;
+    display: block; /* Keeps labels above the inputs */
+    color: #ff9800; /* Matches the website's accent color */
+}
+
+
+
+.form-container button:hover {
+    background-color: #e88d00; /* Slightly darker shade for hover effect */
+}
+
+/* Error Messages */
+.error-message {
+    color: #fc0000; /* Bright red for error text */
+    font-size: 0.9em;
+    margin-top: -1em;
+    margin-bottom: 1em;
+    display: block; /* Ensures proper spacing below inputs */
+}
+
+fieldset {
+    padding: 1em; /* Adds space inside the fieldset */
+}
+
+legend {
+    font-size: 1.2em; /* Optional: Adjust font size for emphasis */
+    font-weight: bold; /* Optional: Make it stand out */
+    margin-bottom: 1em; /* Adds spacing below the legend text */
+    color: #ff9800; /* Matches the site's theme */
+}
+
+.invalid {
+    border-color: #ff4d4d;
+}
+
+/* Form Results Section */
+.form-results {
+    max-width: 70%;
+    margin: 7em auto;
+    padding: 2.5em;
+    background-color: #24243c; /* Matches site theme */
+    border-radius: 8px; /* Smooth corners */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.7); /* Add depth */
+    color: #f5f5f5;
+    line-height: 2;
+}
+
+.form-results h1 {
+    color: #ff9800; /* Accent color */
+    text-align: center;
+    margin-bottom: 1em;
+}
+
+.form-results .submitted-details h2 {
+    color: #ff9800;
+    border-bottom: 2px solid #ff9800;
+    padding-bottom: 0.5em;
+    margin-bottom: 1em;
+}
+
+.form-results ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.form-results li {
+    margin-bottom: 1em;
+    line-height: 1.5;
+}
+
+.form-results li strong {
+    color: #ff9800; /* Highlight field names */
+}
+
+.trailer-container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: black;
+    width: 50%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 1;
+    transition: opacity 0.7s;
+    z-index: 1;
+}
+
+.trailer-container video {
+    position: relative;
+    max-width: 50%;
+    outline: none;
+}
+
+@media (max-width: 991px) {
+    .trailer-container video {
+        max-width: 90%;
+    }
+}
+
+.close-icon {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+.active.trailer-container {
+    visibility: hidden;
+    opacity: 0;
+}
+
+/* Voting Results Section */
+.form-results .voted-for {
+    text-align: center;
+    margin-top: 1.5em;
+}
+
+
+.voted-for h2 {
+    color: #ff9800;
+    margin-bottom: 1em;
+}
+
+.voted-for .voted-image {
+    max-width: 70%;
+    height: auto;
+    display: block;
+    margin: 0 auto 2em;
+    border-radius: 8px; /* Optional: Add rounded corners */
+}
+
+
+/* Events Schedule Section */
+.events-schedule {
+    text-align: center;
+    color: #f5f5f5; /* Matches text color of the site */
+    padding: 2em 1em; /* Add spacing around the section */
+    
+    margin: 2em auto; /* Center the section */
+    max-width: 80%; /* Constrain width for better readability */
+}
+
+/* Schedule Header */
+.events-schedule h1 {
+    font-size: 2.5em;
+    color: #ff9800; /* Accent color for the header */
+    margin-bottom: 1em;
+}
+
+/* Schedule Subheader */
+.events-schedule h2 {
+    font-size: 1.8em;
+    color: #dcdcdc; /* Subtle text color for subheaders */
+    margin-bottom: 0.5em;
+}
+
+/* Schedule Text */
+.events-schedule p {
+    font-size: 1.2em;
+    margin: 0.5em 0;
+    color: #dcdcdc; /* Matches the site's subtle text color */
+}
+
+.events-schedule img {
+    width: 80%;
+}
+
+/* Schedule List */
+.events-schedule ul {
+    list-style-type: none; /* Remove default bullets */
+    padding: 0; /* Remove default padding */
+    margin-top: 1em;
+}
+
+.events-schedule ul li {
+    font-size: 1.2em;
+    margin-bottom: 0.5em;
+    color: #ff9800; /* Accent color for the list items */
+}
+
+.where-to-watch h1 {
+    font-size: 2em;
+    color: #ff9800; /* Accent color */
+    margin-bottom: 1em;
+}
+
+/* Watch Platforms Grid */
+.watch-platforms {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5em;
+    margin: 2em auto;
+    max-width: 1200px;
+    padding: 1em;
+}
+
+/* Individual Platform */
+.platform {
+    background-color: #121212;
+    border-radius: 8px;
+    padding: 1.5em;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    outline: 2px solid rgb(19, 105, 101);
+}
+
+.platform:hover {
+    transform: translateY(-10px); /* Adds lift effect */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.7);
+    outline: 3px solid rgb(19, 105, 101);
+}
+
+/* Platform Logo */
+.platform img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 1em;
+    
+}
+
+/* Platform Title */
+.platform h2 {
+    font-size: 1.3em;
+    color: #ff9800;
+    margin-bottom: 0.5em;
+}
+
+.platform-link {
+    text-decoration: none;
+}
+
+.spotlight-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5em;
+    margin: 2em auto;
+    max-width: 100%;
+    padding: 1em;
+}
+
+.spotlight-cards {
+    background-color: #121212;
+    border-radius: 10px;
+    padding: 1em;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    position: relative;
+}
+
+.spotlight-cards img {
+    width: 100%;
+}
+
+.spotlight-cards:hover::after, .spotlight-cards:hover::before {
+    content:'';
+    position: absolute;
+    background-image: conic-gradient(from var(--angle),transparent, #04b0ee);
+    height: 100%;
+    width: 100%;
+    top: 50%;
+    left: 50%;
+    translate: -50% -50%;
+    z-index: -1;
+    padding: 5px;
+    border-radius: 10px;
+    animation: 5s spin linear infinite;
+   
+}
+
+.spotlight-cards:hover::after{
+    filter: blur(1.5rem);
+    opacity: 0.3;
+}
+
+.spotlight-btn {
+    text-decoration: none;
+    background-color: #ff9800;
+    color: #1e1e2f;
+    border: none;
+    border-radius: 4px;
+    padding:   0.5em 1em;
+    font-size: 1em;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-block;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.spotlight-btn:hover {
+    background-color: #e88d00; /* Slightly darker shade for hover effect */
+}
+
+@property --angle{
+    syntax: "<angle>";
+    initial-value: 0deg;
+    inherits: false;
+}
+
+
+@keyframes spin{
+    from{
+        --angle: 0deg;
+    }
+    to{
+        --angle:360deg;
+    }
+}

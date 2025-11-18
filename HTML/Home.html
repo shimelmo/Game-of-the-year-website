@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Declares the document type as HTML5 and sets the language to English -->
+<head>
+    <meta charset="UTF-8">
+    <!-- Sets the character encoding to UTF-8 for international character support -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Ensures the website is responsive on all devices by setting the viewport scale -->
+    <title>Home | Game of the Year</title>
+    <!-- Specifies the title of the webpage -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Links the external CSS file for styling the webpage -->
+</head>
+<body>
+    <!-- Body section where all visible content is placed -->
+
+    <header>
+        <!-- Defines the header section of the page -->
+        <nav>
+            <!-- Navigation bar for website navigation -->
+            <div class="logo">Game of the Year</div>
+            <!-- Displays the website logo or name -->
+            <ul class="nav-links">
+                <!-- Unordered list for navigation links -->
+                <li><a href="Home.html">Home</a></li>
+                <!-- Link to the Home page -->
+                <li><a href="nominations.html">Nominations</a></li>
+                <!-- Link to the Nominations page -->
+                <li><a href="voting.html">Voting</a></li>
+                <!-- Link to the Voting page -->
+                <li><a href="hall_of_fame.html">Hall of Fame</a></li>
+                <!-- Link to the Hall of Fame page -->
+                <li><a href="events.html">Events</a></li>
+                <!-- Link to the Events page -->
+                <li><a href="spotlight.html">Spotlight</a></li>
+                <!-- Link to the Spotlight page -->
+            </ul>
+        </nav>
+    </header>
+
+    <div class="featured-image-left"></div>
+    <!-- Placeholder div for the left featured image -->
+    <div class="featured-image-right"></div>
+    <!-- Placeholder div for the right featured image -->
+
+    <main>
+        <!-- Main content area -->
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <!-- Section for the hero banner -->
+            <h1>Welcome to Game of the Year 2024</h1>
+            <!-- Main heading for the hero section -->
+            <p>
+                Join us in celebrating the best games that brought joy, excitement, and innovation to players around the world.
+            </p>
+            <!-- Description for the hero section -->
+            <button onclick="location.href='voting.html'" class="spotlight-btn">Vote Now</button>
+            <!-- Button to redirect users to the Voting page -->
+        </section>
+
+        <!-- About Section -->
+        <section class="about">
+            <!-- Section to provide information about the website -->
+            <h2>About This Website</h2>
+            <!-- Heading for the About section -->
+            <p>
+                This website is your gateway to the Game of the Year awards. Here, you can nominate and vote for your favorite games,
+                explore the Hall of Fame, and stay informed about upcoming events. Let your voice be heard!
+            </p>
+            <!-- Description about the purpose of the website -->
+        </section>
+
+        <!-- Highlights Section -->
+        <section class="highlights">
+            <!-- Section to highlight key features of the website -->
+            <h2>What Can You Do</h2>
+            <!-- Heading for the Highlights section -->
+            <div class="highlight-container">
+                <!-- Container to group highlight features -->
+                <div class="floating-box">
+                    <!-- Floating box to highlight the Nominate feature -->
+                    <h3>Nominate</h3>
+                    <!-- Heading for the Nominate feature -->
+                    <p>
+                        Submit your nominations for the best games of the year. Make sure your favorite gets the recognition it deserves!
+                    </p>
+                    <!-- Description for the Nominate feature -->
+                </div>
+                <div class="floating-box">
+                    <!-- Floating box to highlight the Hall of Fame feature -->
+                    <h3>Hall of Fame</h3>
+                    <!-- Heading for the Hall of Fame feature -->
+                    <p>
+                        Discover past winners and learn what made these games legendary.
+                    </p>
+                    <!-- Description for the Hall of Fame feature -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <!-- Footer section for website credits -->
+        <p>&copy; 2024 Game of the Year. All rights reserved.</p>
+        <!-- Copyright notice -->
+    </footer>
+
+    <!-- External JavaScript files -->
+    <script src="JavaScript/MainPageHeight.js"></script>
+    <!-- JavaScript file to manage the main page height dynamically -->
+    <script src="JavaScript/HomePageLeftImage.js"></script>
+    <!-- JavaScript file to handle the left featured image -->
+    <script src="JavaScript/HomePageRightImage.js"></script>
+    <!-- JavaScript file to handle the right featured image -->
+</body>
+</html>

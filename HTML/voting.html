@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voting | Game of the Year</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" 
+    integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Game of the Year</div>
+            <ul class="nav-links">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="nominations.html">Nominations</a></li> 
+                <li><a href="voting.html">Voting</a></li> 
+                <li><a href="hall_of_fame.html">Hall of Fame</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="spotlight.html">Spotlight</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="featured-image-left"> </div>
+    <div class="featured-image-right"></div>
+    
+
+    <main>
+        <!-- Main content area -->
+    
+        <section class="hero">
+            <!-- Hero section to introduce the voting feature -->
+            <h1>Here you can vote on the current Game of the Year!</h1>
+            <!-- Main heading inviting users to vote -->
+            <p>Choose from the games below to select your favorite. You can also view their respective trailers.</p>
+            <!-- Description guiding users to vote and watch trailers -->
+        </section>
+    
+        <div class="spotlight-grid">
+            <!-- Grid layout to display voting cards -->
+    
+            <!-- Spotlight Card: Red Dead Redemption 2 -->
+            <div class="spotlight-cards">
+                <section class="hero">
+                    <!-- Individual card for Red Dead Redemption 2 -->
+                    <img src="images/Red Dead Redemption 2.jpg" alt="Red Dead Redemption 2">
+                    <!-- Image of the game -->
+                    <p>Red Dead Redemption 2</p>
+                    <!-- Game title -->
+                    <form action="submit_vote.php" method="POST">
+                        <!-- Form for submitting a vote -->
+                        <input type="hidden" name="game-name" value="Red Dead Redemption 2">
+                        <!-- Hidden input to pass game name -->
+                        <input type="hidden" name="game-image" value="images/Red Dead Redemption 2.jpg">
+                        <!-- Hidden input to pass game image -->
+                        <button type="submit" class="spotlight-btn">Vote</button>
+                        <!-- Submit button to vote -->
+                    </form>
+                    <button class="spotlight-btn">Watch Trailer</button>
+                    <!-- Button to watch the trailer -->
+                </section>
+                <div class="trailer-container active">
+                    <!-- Container for the game trailer -->
+                    <video src="videos/Red Dead Redemption 2 Trailer.mp4" controls></video>
+                    <!-- Video element for the game trailer -->
+                    <i class="fa-regular fa-circle-xmark fa-2x close-icon"></i>
+                    <!-- Close icon for trailer -->
+                </div>
+            </div>
+    
+            <!-- Spotlight Card: Doom Eternal -->
+            <div class="spotlight-cards">
+                <section class="hero">
+                    <!-- Individual card for Doom Eternal -->
+                    <img src="images/Doom Eternal.jpg" alt="Doom Eternal">
+                    <p>Doom Eternal</p>
+                    <form action="submit_vote.php" method="POST">
+                        <input type="hidden" name="game-name" value="Doom Eternal">
+                        <input type="hidden" name="game-image" value="images/Doom Eternal.jpg">
+                        <button type="submit" class="spotlight-btn">Vote</button>
+                    </form>
+                    <button class="spotlight-btn">Watch Trailer</button>
+                </section>
+                <div class="trailer-container active">
+                    <video src="videos/Doom Eternal Trailer.mp4" controls></video>
+                    <i class="fa-regular fa-circle-xmark fa-2x close-icon"></i>
+                </div>
+            </div>
+    
+            <!-- Spotlight Card: DC Universe Online -->
+            <div class="spotlight-cards">
+                <section class="hero">
+                    <img src="images/DC Universe Online.jpg" alt="DC Universe Online">
+                    <p>DC Universe Online</p>
+                    <form action="submit_vote.php" method="POST">
+                        <input type="hidden" name="game-name" value="DC Universe Online">
+                        <input type="hidden" name="game-image" value="images/Dc Universe Online.jpg">
+                        <button type="submit" class="spotlight-btn">Vote</button>
+                    </form>
+                    <button class="spotlight-btn">Watch Trailer</button>
+                </section>
+                <div class="trailer-container active">
+                    <video src="videos/Dc Universe Online Trailer.webm" controls></video>
+                    <i class="fa-regular fa-circle-xmark fa-2x close-icon"></i>
+                </div>
+            </div>
+        </div>
+    
+        <div class="spotlight-grid">
+            <!-- Additional grid layout for more voting cards -->
+    
+            <!-- Spotlight Card: Lego Star Wars -->
+            <div class="spotlight-cards">
+                <section class="hero">
+                    <img src="images/Lego Star Wars.jpg" alt="Lego Star Wars">
+                    <p>Lego Star Wars: The Complete Saga</p>
+                    <form action="submit_vote.php" method="POST">
+                        <input type="hidden" name="game-name" value="Lego Star Wars">
+                        <input type="hidden" name="game-image" value="images/Lego Star Wars.jpg">
+                        <button type="submit" class="spotlight-btn">Vote</button>
+                    </form>
+                    <button class="spotlight-btn">Watch Trailer</button>
+                </section>
+                <div class="trailer-container active">
+                    <video src="videos/Lego Star Wars.webm" controls></video>
+                    <i class="fa-regular fa-circle-xmark fa-2x close-icon"></i>
+                </div>
+            </div>
+    
+            <!-- Spotlight Card: Cyberpunk 2077 -->
+            <div class="spotlight-cards">
+                <section class="hero">
+                    <img src="images/Cyberpunk 2077.jpg" alt="Cyberpunk 2077">
+                    <p>Cyberpunk 2077</p>
+                    <form action="submit_vote.php" method="POST">
+                        <input type="hidden" name="game-name" value="Cyberpunk 2077">
+                        <input type="hidden" name="game-image" value="images/Cyberpunk 2077.jpg">
+                        <button type="submit" class="spotlight-btn">Vote</button>
+                    </form>
+                    <button class="spotlight-btn">Watch Trailer</button>
+                </section>
+                <div class="trailer-container active">
+                    <video src="videos/Cyberpunk 2077 trailer.webm" controls></video>
+                    <i class="fa-regular fa-circle-xmark fa-2x close-icon"></i>
+                </div>
+            </div>
+    
+            <!-- Spotlight Card: God of War Ragnarok -->
+            <div class="spotlight-cards">
+                <section class="hero">
+                    <img src="images/God of War Ragnarok.jpg" alt="God of War Ragnarok">
+                    <p>God of War Ragnarok</p>
+                    <form action="submit_vote.php" method="POST">
+                        <input type="hidden" name="game-name" value="God of War Ragnarok">
+                        <input type="hidden" name="game-image" value="images/God Of War Ragnarok.jpg">
+                        <button type="submit" class="spotlight-btn">Vote</button>
+                    </form>
+                    <button class="spotlight-btn">Watch Trailer</button>
+                </section>
+                <div class="trailer-container active">
+                    <video src="videos/God Of War Ragnarok.webm" controls></video>
+                    <i class="fa-regular fa-circle-xmark fa-2x close-icon"></i>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    
+
+    <footer>
+        <p>&copy; 2024 Game of the Year. All rights reserved.</p>
+    </footer>
+
+    <script src="JavaScript/MainPageHeight.js"></script>
+    <script src="JavaScript/HomePageLeftImage.js"></script>
+    <script src="JavaScript/HomePageRightImage.js"></script>
+    <script src="JavaScript/Trailers.js"></script>
+
+    </body>
+ </html>
